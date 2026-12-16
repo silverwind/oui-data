@@ -1,6 +1,6 @@
 {
   "name": "oui-data",
-  "version": "2.1.78",
+  "version": "2.1.79",
   "description": "IEEE OUI database as JSON",
   "author": "silverwind <me@silverwind.io>",
   "repository": {
